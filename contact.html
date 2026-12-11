@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmileCare | تواصل معنا</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== الهيدر + النافبار ===================== -->
+  <header class="site-header">
+    <div class="container navbar">
+
+      <a href="index.html" class="nav-logo">
+        SmileCare
+        <img src="images/logo.png" alt="SmileCare Logo" class="logo-img">
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="services.html">خدماتنا</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html" class="active">تواصل معنا</a>
+          <a href="#bookingForm" class="nav-cta nav-cta-mobile">احجز موعدك</a>
+        </nav>
+
+        <a href="#bookingForm" class="nav-cta nav-cta-desktop">احجز موعدك</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== عنوان الصفحة ===================== -->
+    <div class="page-header">
+      <div class="container">
+        <h1>تواصل معنا</h1>
+        <p>نحن هنا للإجابة على جميع استفساراتك ومساعدتك في حجز موعدك</p>
+        <div class="breadcrumb"><a href="index.html">الرئيسية</a> / تواصل معنا</div>
+      </div>
+    </div>
+
+    <!-- ===================== نموذج الحجز + معلومات التواصل ===================== -->
+    <section class="contact-section">
+      <div class="container contact-wrap">
+
+        <!-- نموذج حجز الموعد -->
+        <div class="contact-form-card" id="bookingForm">
+          <h2>احجز موعدك الآن</h2>
+          <p>املأ النموذج التالي وسيتواصل معك فريقنا لتأكيد الموعد</p>
+
+          <form id="contactForm">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">الاسم الكامل</label>
+                <input type="text" id="name" name="name" placeholder="مثال: أحمد محمد" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">رقم الهاتف</label>
+                <input type="tel" id="phone" name="phone" placeholder="0599123456" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">الخدمة المطلوبة</label>
+                <select id="service" name="service" required>
+                  <option value="" selected disabled>اختر الخدمة</option>
+                  <option value="implant">زراعة الأسنان</option>
+                  <option value="whitening">تبييض الأسنان</option>
+                  <option value="braces">تقويم الأسنان</option>
+                  <option value="cleaning">تنظيف الأسنان</option>
+                  <option value="hollywood">ابتسامة هوليوود</option>
+                  <option value="filling">حشوات تجميلية</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="time">الوقت المفضل</label>
+                <input type="time" id="time" name="time">
+              </div>
+              <div class="form-group">
+                <label for="date">التاريخ المفضل</label>
+                <input type="date" id="date" name="date">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">ملاحظات إضافية</label>
+              <textarea id="message" name="message" rows="4" placeholder="اكتب أي تفاصيل إضافية عن طلبك..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">تأكيد الحجز</button>
+          </form>
+        </div>
+
+        <!-- معلومات التواصل -->
+        <div class="contact-info-card">
+
+          <!-- زخرفة علوية -->
+          <div class="contact-visual">
+            <img src="images/contact-illustration.png" alt="تواصل معنا">
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.5 7-11.5A7 7 0 105 9.5C5 14.5 12 21 12 21z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <div>
+              <h4>العنوان</h4>
+              <p>شارع الجامعة، رام الله، فلسطين</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 3h3l1.5 4L9 8.5a12 12 0 006.5 6.5L17 14l4 1.5V19a2 2 0 01-2 2C10.5 21 3 13.5 3 5a2 2 0 013-2z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <h4>رقم الهاتف</h4>
+              <p>059-123-0000</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4 6.5l8 6 8-6" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <h4>البريد الإلكتروني</h4>
+              <p>info@smilecare.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>ساعات العمل</h4>
+              <p>السبت - الخميس: 9ص - 9م<br>الجمعة: مغلق</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== الفوتر ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <div class="footer-logo">
+          SmileCare
+          <img src="images/logo.png" alt="SmileCare Logo" class="logo-img">
+        </div>
+        <p>عيادة متخصصة في طب وتجميل الأسنان، نقدم رعاية طبية متكاملة بأحدث التقنيات.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>ساعات العمل</h4>
+        <p>السبت - الخميس: 9ص - 9م</p>
+        <p>الجمعة: مغلق</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>تابعنا</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="فيسبوك"><img src="images/icon-facebook.png" alt="Facebook"></a>
+          <a href="#" aria-label="تويتر"><img src="images/icon-twitter.png" alt="Twitter"></a>
+          <a href="#" aria-label="انستغرام"><img src="images/icon-instagram.png" alt="Instagram"></a>
+          <a href="#" aria-label="واتساب"><img src="images/icon-whatsapp.png" alt="WhatsApp"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      SmileCare 2025 © جميع الحقوق محفوظة
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

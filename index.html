@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmileCare | عيادة أسنان وتجميل</title>
+
+<!-- خط Cairo من Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== الهيدر + النافبار ===================== -->
+  <header class="site-header">
+    <div class="container navbar">
+
+      <!-- [يمين]: اللوجو -->
+      <a href="index.html" class="nav-logo">
+        SmileCare
+        <img src="images/logo.png" alt="SmileCare Logo" class="logo-img">
+      </a>
+
+      <!-- [يسار]: الروابط + زر الحجز مع بعض -->
+      <div class="nav-right">
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="active">الرئيسية</a>
+          <a href="services.html">خدماتنا</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">تواصل معنا</a>
+          <!-- الزر بيظهر جوا القائمة كمان بالموبايل -->
+          <a href="#booking" class="nav-cta nav-cta-mobile">احجز موعدك</a>
+        </nav>
+
+        <a href="#booking" class="nav-cta nav-cta-desktop">احجز موعدك</a>
+      </div>
+
+      <!-- زر الهامبرغر للموبايل -->
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== الهيرو ===================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+          <span class="hero-badge">🦷 عيادتك الموثوقة للأسنان</span>
+          <h1>ابتسامتك تستحق <br><span>الأفضل دائمًا</span></h1>
+          <p>فريق طبي متخصص وأحدث التقنيات في طب وتجميل الأسنان، لنمنحك ابتسامة واثقة وصحة فموية متكاملة.</p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">احجز موعدك الآن</a>
+            <a href="services.html" class="btn btn-outline">تصفح خدماتنا</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="images/hero.png" alt="SmileCare Hero" class="hero-img">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== الإحصائيات ===================== -->
+    <section class="stats">
+      <div class="container stats-grid">
+         <div class="stat-card">
+          <div class="num">12+</div>
+          <div class="label">سنة خبرة</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">8+</div>
+          <div class="label">طبيب متخصص</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">5000+</div>
+          <div class="label">مريض راضٍ</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">24/7</div>
+          <div class="label">خدمة الطوارئ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== خدماتنا ===================== -->
+    <section class="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">خدماتنا</span>
+          <h2 class="section-title">نقدم أفضل رعاية لأسنانك</h2>
+          <p class="section-subtitle">مجموعة متكاملة من الخدمات الطبيةوالتجميلية بأيدي متخصصين  </p>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <div class="icon-circle">
+                <img src="images/service-implant.png" alt="زراعة الأسنان">
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>زراعة الأسنان</h3>
+              <p>حل دائم وطبيعي المظهر لتعويض الأسنان المفقودة باستخدام غرسات عالية الجودة.</p>
+              <div class="service-price">يبدأ من <span>2200 ₪</span></div>
+              <a href="services.html" class="service-btn">عرض التفاصيل</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <div class="icon-circle">
+                <img src="images/service-whitening.png" alt="تبييض الأسنان">
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>تبييض الأسنان</h3>
+              <p>جلسة تبييض احترافية وآمنة تمنحك ابتسامة أكثر إشراقًا خلال زيارة واحدة فقط.</p>
+              <div class="service-price">يبدأ من <span>450 ₪</span></div>
+              <a href="services.html" class="service-btn">عرض التفاصيل</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <div class="icon-circle">
+                <img src="images/service-braces.png" alt="تقويم الأسنان">
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>تقويم الأسنان</h3>
+              <p>تصحيح اصطفاف الأسنان ومعالجة مشاكل الإطباق باستخدام أحدث أنواع التقويم.</p>
+              <div class="service-price">يبدأ من <span>3500 ₪</span></div>
+              <a href="services.html" class="service-btn">عرض التفاصيل</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <div class="icon-circle">
+                <img src="images/service-cleaning.png" alt="تنظيف الأسنان">
+              </div>
+            </div>
+            <div class="service-body">
+              <h3>تنظيف الأسنان</h3>
+              <p>جلسة تنظيف شاملة لإزالة الجير والبلاك والحفاظ على صحة اللثة والأسنان.</p>
+              <div class="service-price">يبدأ من <span>80 ₪</span></div>
+              <a href="services.html" class="service-btn">عرض التفاصيل</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="services-more">
+          <a href="services.html" class="btn btn-primary">عرض جميع الخدمات</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== آراء المرضى ===================== -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">آراء مرضانا</span>
+          <h2 class="section-title">ماذا يقول مرضانا عنا</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>أفضل عيادة تعاملت معها، حجز الموعد كان سهل والانتظار كان أقل من المتوقع.</p>
+            <div class="testimonial-author">لينا عبدالله</div>
+            <div class="testimonial-role">زراعة أسنان</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>دكتور محترف جدًا وشرح كل خطوة بالتفصيل، نتيجة التبييض فاقت توقعاتي تمامًا.</p>
+            <div class="testimonial-author">محمد خالد</div>
+            <div class="testimonial-role">تبييض أسنان</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>تجربتي مع عيادة SmileCare كانت رائعة، الطاقم محترف والعيادة نظيفة جدًا وأنيقة.</p>
+            <div class="testimonial-author">سارة أحمد</div>
+            <div class="testimonial-role">تقويم أسنان</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== قسم الحجز / CTA ===================== -->
+    <section id="booking">
+      <div class="container">
+        <div class="cta">
+          <h2>جاهز لابتسامة جديدة؟</h2>
+          <p>احجز موعدك الآن واحصل على استشارة أولية مجانية</p>
+          <a href="contact.html" class="btn btn-white">احجز موعدك</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== الفوتر ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <div class="footer-logo">
+          SmileCare
+          <img src="images/logo.png" alt="SmileCare Logo" class="logo-img">
+        </div>
+        <p>عيادة متخصصة في طب وتجميل الأسنان، نقدم رعاية طبية متكاملة بأحدث التقنيات.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>ساعات العمل</h4>
+        <p>السبت - الخميس: 9ص - 9م</p>
+        <p>الجمعة: مغلق</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>تابعنا</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="فيسبوك"><img src="images/icon-facebook.png" alt="Facebook"></a>
+          <a href="#" aria-label="تويتر"><img src="images/icon-twitter.png" alt="Twitter"></a>
+          <a href="#" aria-label="انستغرام"><img src="images/icon-instagram.png" alt="Instagram"></a>
+          <a href="#" aria-label="واتساب"><img src="images/icon-whatsapp.png" alt="WhatsApp"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      SmileCare 2025 © جميع الحقوق محفوظة
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
